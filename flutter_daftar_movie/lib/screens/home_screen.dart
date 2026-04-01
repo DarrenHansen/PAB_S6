@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
     super.initState();
     _loadMovies();
   }
-//
+
   Future<void> _loadMovies() async {
     final List<Map<String, dynamic>> allMoviesData = await _apiService
         .getAllMovies();

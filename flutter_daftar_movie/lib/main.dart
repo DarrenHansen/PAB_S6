@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_daftar_movie/screens/home_screen.dart';
+import 'package:flutter_daftar_movie/screens/favorite_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
